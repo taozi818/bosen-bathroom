@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "siteId": "bosen-bathroom-20260822111746-ab8da897",
+  "name": "bosen-bathroom-20260822111746",
+  "kind": "react-vite",
+  "devCommand": "vite",
+  "buildCommand": "vite build",
+  "outputDir": "dist",
+  "entry": "index.html",
+  "createdBy": "accio-site-builder",
+  "createdAt": "2026-08-22T03:17:58.684Z",
+  "installedAt": "2026-08-22T03:25:32.148Z",
+  "databaseUrl": "",
+  "subdomain": "bosen666",
+  "publishedUrl": "https://bosen666.site.accio.ai",
+  "publishedAt": "2026-08-22T03:28:28.945Z",
+  "deployId": "dep_1787369306666_dcd2f02b"
+}
