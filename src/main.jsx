@@ -260,7 +260,7 @@ function SupportPage({ setCurrentPage }) {
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [currentPage, setCurrentPage] = useState('home');
+  const [currentPage, setCurrentPage] = useState('support');
   const [filter, setFilter] = useState('All');
   const [openFaq, setOpenFaq] = useState(0);
   const filters = ['All', 'Basins', 'Showers', 'Faucets', 'Hardware'];
@@ -268,10 +268,10 @@ function App() {
 
   useEffect(() => {
     const handleHashChange = () => {
-      if (window.location.hash === '#support') {
-        setCurrentPage('support');
-      } else {
+      if (window.location.hash === '#home') {
         setCurrentPage('home');
+      } else {
+        setCurrentPage('support');
       }
     };
     window.addEventListener('hashchange', handleHashChange);
@@ -281,17 +281,17 @@ function App() {
 
   return (
     <div className="site-shell">
-      <div className="announcement"><Sparkles size={15} /> Bathroom details, made calmer. <a href="#contact" onClick={() => setCurrentPage('home')}>Start an inquiry <ArrowRight size={13} /></a></div>
+      <div className="announcement"><Sparkles size={15} /> Bathroom details, made calmer. <a href="#contact" onClick={() => { setCurrentPage('home'); window.location.hash = 'contact'; }}>Start an inquiry <ArrowRight size={13} /></a></div>
       <header className="site-header">
-        <a className="brand" href="#top" onClick={() => { setCurrentPage('home'); window.location.hash = ''; }} aria-label="Bosen home"><span className="brand-mark"><Droplets size={18} /></span><span>BOSEN</span></a>
+        <a className="brand" href="#top" onClick={() => { setCurrentPage('support'); window.location.hash = ''; }} aria-label="Bosen home"><span className="brand-mark"><Droplets size={18} /></span><span>BOSEN</span></a>
         <nav className={menuOpen ? 'main-nav open' : 'main-nav'} aria-label="Primary navigation">
-          <a href="#products" onClick={() => { setCurrentPage('home'); setMenuOpen(false); }}>Products</a>
-          <a href="#why-bosen" onClick={() => { setCurrentPage('home'); setMenuOpen(false); }}>Why Bosen</a>
-          <a href="#faq" onClick={() => { setCurrentPage('home'); setMenuOpen(false); }}>FAQ</a>
-          <a href="#support" onClick={() => { setCurrentPage('support'); setMenuOpen(false); }} className={currentPage === 'support' ? 'active-nav' : ''}>Support</a>
-          <a href="#contact" onClick={() => { setCurrentPage('home'); setMenuOpen(false); }}>Contact</a>
+          <a href="#products" onClick={() => { setCurrentPage('home'); window.location.hash = 'products'; setMenuOpen(false); }}>Products</a>
+          <a href="#why-bosen" onClick={() => { setCurrentPage('home'); window.location.hash = 'why-bosen'; setMenuOpen(false); }}>Why Bosen</a>
+          <a href="#faq" onClick={() => { setCurrentPage('home'); window.location.hash = 'faq'; setMenuOpen(false); }}>FAQ</a>
+          <a href="#support" onClick={() => { setCurrentPage('support'); window.location.hash = ''; setMenuOpen(false); }} className={currentPage === 'support' ? 'active-nav' : ''}>Support</a>
+          <a href="#contact" onClick={() => { setCurrentPage('home'); window.location.hash = 'contact'; setMenuOpen(false); }}>Contact</a>
         </nav>
-        <a className="header-cta" href="#contact" onClick={() => setCurrentPage('home')}>Request a quote <MoveRight size={16} /></a>
+        <a className="header-cta" href="#contact" onClick={() => { setCurrentPage('home'); window.location.hash = 'contact'; }}>Request a quote <MoveRight size={16} /></a>
         <button className="menu-button" onClick={() => setMenuOpen((value) => !value)} aria-label="Toggle menu">
           {menuOpen ? <X size={21} /> : <Menu size={21} />}
         </button>
@@ -360,7 +360,7 @@ function App() {
         <SupportPage setCurrentPage={setCurrentPage} />
       )}
 
-      <footer className="site-footer"><div className="footer-brand"><a className="brand" href="#top" onClick={() => { setCurrentPage('home'); window.location.hash = ''; }}><span className="brand-mark"><Droplets size={18} /></span><span>BOSEN</span></a><p>Bathroom solutions for considered spaces.</p></div><div className="footer-links"><div><span>Explore</span><a href="#products" onClick={() => { setCurrentPage('home'); }}>Products</a><a href="#why-bosen" onClick={() => { setCurrentPage('home'); }}>Our approach</a></div><div><span>Support</span><a href="#support" onClick={() => { setCurrentPage('support'); }}>Support</a><a href="#faq" onClick={() => { setCurrentPage('home'); }}>FAQ</a><a href="#contact" onClick={() => { setCurrentPage('home'); }}>Contact</a></div><div><span>Project</span><p className="pending">Domain: bosen666.com<br />Business details pending</p></div></div><div className="footer-bottom"><span>© 2026 Bosen. Product information pending confirmation.</span><span>Built for better bathroom decisions.</span></div></footer>
+      <footer className="site-footer"><div className="footer-brand"><a className="brand" href="#top" onClick={() => { setCurrentPage('support'); window.location.hash = ''; }}><span className="brand-mark"><Droplets size={18} /></span><span>BOSEN</span></a><p>Bathroom solutions for considered spaces.</p></div><div className="footer-links"><div><span>Explore</span><a href="#products" onClick={() => { setCurrentPage('home'); window.location.hash = 'products'; }}>Products</a><a href="#why-bosen" onClick={() => { setCurrentPage('home'); window.location.hash = 'why-bosen'; }}>Our approach</a></div><div><span>Support</span><a href="#support" onClick={() => { setCurrentPage('support'); window.location.hash = ''; }}>Support</a><a href="#faq" onClick={() => { setCurrentPage('home'); window.location.hash = 'faq'; }}>FAQ</a><a href="#contact" onClick={() => { setCurrentPage('home'); window.location.hash = 'contact'; }}>Contact</a></div><div><span>Project</span><p className="pending">Domain: bosen666.com<br />Business details pending</p></div></div><div className="footer-bottom"><span>© 2026 Bosen. Product information pending confirmation.</span><span>Built for better bathroom decisions.</span></div></footer>
     </div>
   );
 }
