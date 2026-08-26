@@ -22,31 +22,38 @@ import './styles.css';
 
 const products = [
   {
-    name: 'Bosen Basin Collection',
-    type: 'Basins',
-    note: 'Clean silhouettes for calm, contemporary bathrooms.',
-    spec: 'Product details pending',
-    visual: 'basin'
-  },
-  {
-    name: 'Bosen Shower Systems',
-    type: 'Showers',
-    note: 'Complete shower solutions designed for daily comfort.',
-    spec: 'Product details pending',
-    visual: 'shower'
-  },
-  {
-    name: 'Bosen Faucet Series',
+    name: 'Spring Commercial Kitchen Faucet',
     type: 'Faucets',
-    note: 'Precise water control with a refined architectural finish.',
-    spec: 'Product details pending',
+    note: 'Modern single handle high-arch spring pre-rinse design with pull-down sprayer.',
+    spec: '$146.90 USD',
     visual: 'faucet'
   },
   {
-    name: 'Bosen Bathroom Hardware',
+    name: 'Modern LED Waterfall Faucet',
+    type: 'Faucets',
+    note: 'Premium single handle design with built-in hydroelectric LED lights.',
+    spec: '$99.98 USD',
+    visual: 'faucet'
+  },
+  {
+    name: 'Thermostatic Luxury Shower Mixer',
+    type: 'Showers',
+    note: 'Constant safe water temperature control with luxury overhead rain shower system.',
+    spec: '$148.98 USD',
+    visual: 'shower'
+  },
+  {
+    name: 'Concealed Brass Basin Tap',
+    type: 'Basins',
+    note: 'Architectural minimalist wall-mounted bathroom basin faucet with solid brass body.',
+    spec: '$145.90 USD',
+    visual: 'basin'
+  },
+  {
+    name: 'Bosen Brushed Gold Hardware Set',
     type: 'Hardware',
-    note: 'Quietly considered details that finish the room.',
-    spec: 'Product details pending',
+    note: 'Solid brass luxury gold finish towel bars, robe hooks, and toilet paper holder.',
+    spec: '$89.00 USD',
     visual: 'hardware'
   }
 ];
@@ -300,62 +307,365 @@ function App() {
 
       {currentPage === 'home' ? (
         <main id="top">
-          <section className="hero-section">
+          
+          {/* Section 1: Hero Block */}
+          <section className="hero-section text-center">
             <div className="hero-copy">
-              <div className="eyebrow"><span className="eyebrow-dot" /> Bathroom solutions for considered spaces</div>
-              <h1>Make room for <em>better</em> water.</h1>
-              <p>Thoughtful bathroom products for homes, hospitality, and projects that care about every daily detail.</p>
-              <div className="hero-actions">
-                <a className="button primary" href="#products">Explore products <ArrowRight size={17} /></a>
-                <a className="text-link" href="#why-bosen">Why Bosen <MoveRight size={16} /></a>
+              <div className="eyebrow"><span className="eyebrow-dot" /> ✓ 100% Pressure Tested | Factory Certified</div>
+              <h1>Factory-Direct Precision Faucets & Bathroom Goods — No Middlemen, No Markups</h1>
+              <p className="hero-subtext">Brass-forged. Leak-proof tested. Delivered straight from Bosen's factory to your sink.</p>
+              <div className="hero-actions justify-center">
+                <a className="button primary" href="#products">Shop Retail Now <ArrowRight size={17} /></a>
+                <a className="button outline" href="#contact" onClick={() => { window.location.hash = 'contact'; }}>Request Wholesale Pricing <MoveRight size={16} /></a>
               </div>
-              <div className="hero-proof"><span><Check size={15} /> Product catalogue in progress</span><span><Check size={15} /> OEM / ODM enquiries welcome</span></div>
-            </div>
-            <div className="hero-art" aria-label="Abstract bathroom product composition">
-              <div className="hero-card hero-card-back"><span>FORM / FUNCTION</span></div>
-              <div className="hero-card hero-card-main"><div className="hero-faucet" /><span>WATER, REFINED</span></div>
-              <div className="hero-orb orb-one" /><div className="hero-orb orb-two" />
-              <div className="hero-note">BOSEN<br /><strong>Bathroom goods</strong></div>
+              
+              {/* Aimadi Badges Strip */}
+              <div className="badge-strip">
+                <div className="badge-item">
+                  <span className="badge-icon">🏭</span>
+                  <div className="badge-text">
+                    <h3>Direct from Manufacturer</h3>
+                    <p>No middlemen markups</p>
+                  </div>
+                </div>
+                <div className="badge-item">
+                  <span className="badge-icon">✅</span>
+                  <div className="badge-text">
+                    <h3>100% Pressure Tested</h3>
+                    <p>Every unit certified leak-proof</p>
+                  </div>
+                </div>
+                <div className="badge-item">
+                  <span className="badge-icon">🔩</span>
+                  <div className="badge-text">
+                    <h3>Lead-Free Brass</h3>
+                    <p>Premium ceramic cartridges only</p>
+                  </div>
+                </div>
+                <div className="badge-item">
+                  <span className="badge-icon">🚚</span>
+                  <div className="badge-text">
+                    <h3>Fast Fulfillment</h3>
+                    <p>On-time delivery guaranteed</p>
+                  </div>
+                </div>
+                <div className="badge-item">
+                  <span className="badge-icon">🔧</span>
+                  <div className="badge-text">
+                    <h3>OEM/ODM Available</h3>
+                    <p>Custom designs & branding ready</p>
+                  </div>
+                </div>
+              </div>
             </div>
           </section>
 
-          <section className="value-strip" id="why-bosen">
-            <div><span className="strip-kicker">THE BOSEN APPROACH</span><h2>Small details. A better room.</h2></div>
-            <p>We are shaping a bathroom range around clear forms, reliable materials, and a buying experience that makes product decisions easier.</p>
-            <a className="circle-arrow" href="#contact" aria-label="Learn about Bosen"><ArrowRight size={20} /></a>
+          {/* Section 2: Why Homeowners & Buyers Are Making the Switch */}
+          <section className="switch-section" id="why-bosen">
+            <div className="section-heading text-center">
+              <span className="section-kicker">THE BOSEN SOLUTION</span>
+              <h2>Why Homeowners & Buyers Are Making the Switch</h2>
+              <p>We understand your frustrations. That's why we built a better factory-direct path.</p>
+            </div>
+            
+            <div className="switch-grid">
+              {/* B2C */}
+              <div className="switch-column">
+                <h3 className="column-title">For Homeowners & DIY (B2C)</h3>
+                
+                <div className="switch-card">
+                  <div className="card-icon">💸</div>
+                  <div className="card-detail">
+                    <h4>Brand Markup Frustration</h4>
+                    <p className="problem">⚠️ Big-box retailers add 200-400% markup on faucets. You're paying for advertising and retail overhead, not quality.</p>
+                    <p className="solution">✓ <strong>Our Solution:</strong> Factory-direct pricing cuts out all middlemen. Premium quality at 50-70% less than retail brands.</p>
+                  </div>
+                </div>
+                
+                <div className="switch-card">
+                  <div className="card-icon">😰</div>
+                  <div className="card-detail">
+                    <h4>Online Purchase Anxiety</h4>
+                    <p className="problem">⚠️ Worried about leaks, peeling finishes, or cheap materials after just a few months of use.</p>
+                    <p className="solution">✓ <strong>Our Solution:</strong> 100% ultra-high-pressure water testing + rigorous salt spray testing. Lead-free brass & ceramic cartridges guaranteed.</p>
+                  </div>
+                </div>
+                
+                <div className="switch-card">
+                  <div className="card-icon">🔧</div>
+                  <div className="card-detail">
+                    <h4>Installation Intimidation</h4>
+                    <p className="problem">⚠️ Complex installation instructions. Hiring a plumber costs $150-300+ per fixture.</p>
+                    <p className="solution">✓ <strong>Our Solution:</strong> Comprehensive installation guides with video tutorials. All standard connections included. Most installs done in under 30 minutes.</p>
+                  </div>
+                </div>
+              </div>
+              
+              {/* B2B */}
+              <div className="switch-column">
+                <h3 className="column-title">For Contractors & Trade (B2B)</h3>
+                
+                <div className="switch-card">
+                  <div className="card-icon">📦</div>
+                  <div className="card-detail">
+                    <h4>Supply Chain Instability</h4>
+                    <p className="problem">⚠️ Current suppliers have unpredictable delivery times, disrupting project timelines and causing costly delays.</p>
+                    <p className="solution">✓ <strong>Our Solution:</strong> Ample production capacity + agile fulfillment system. Consistent on-time delivery with scalable volume support.</p>
+                  </div>
+                </div>
+                
+                <div className="switch-card">
+                  <div className="card-icon">💰</div>
+                  <div className="card-detail">
+                    <h4>Margin Squeeze</h4>
+                    <p className="problem">⚠️ Distributor markups eat into your profit margins. Competitors get better pricing, putting you at a disadvantage.</p>
+                    <p className="solution">✓ <strong>Our Solution:</strong> Factory-direct wholesale pricing with volume discounts. Maximize your margins while staying competitive.</p>
+                  </div>
+                </div>
+                
+                <div className="switch-card">
+                  <div className="card-icon">🔩</div>
+                  <div className="card-detail">
+                    <h4>After-Sales Nightmare</h4>
+                    <p className="problem">⚠️ When products fail, replacement parts are impossible to source. Customer complaints damage your reputation.</p>
+                    <p className="solution">✓ <strong>Our Solution:</strong> Comprehensive spare parts supply system. Direct manufacturer support ensures rapid resolution of any issues.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </section>
 
+          {/* Section 3: Featured Collection */}
           <section className="product-section" id="products">
-            <div className="section-heading"><div><span className="section-kicker">THE COLLECTION</span><h2>Bathroom essentials, <em>beautifully</em> resolved.</h2></div><p>Discover the range currently being prepared for Bosen. Product names, images, and specifications will be replaced with your verified catalogue.</p></div>
+            <div className="section-heading text-center">
+              <span className="section-kicker">FEATURED COLLECTION</span>
+              <h2>Premium Faucets, Beautifully Resolved</h2>
+              <p>Discover Bosen's catalog of certified lead-free brass faucets and shower mixers direct from our production lines.</p>
+            </div>
+            
             <div className="filter-row" role="tablist" aria-label="Product categories">
-              {filters.map((item) => <button key={item} className={filter === item ? 'filter active' : 'filter'} onClick={() => setFilter(item)} role="tab" aria-selected={filter === item}>{item}</button>)}
+              {filters.map((item) => (
+                <button 
+                  key={item} 
+                  className={filter === item ? 'filter active' : 'filter'} 
+                  onClick={() => setFilter(item)} 
+                  role="tab" 
+                  aria-selected={filter === item}
+                >
+                  {item}
+                </button>
+              ))}
             </div>
+            
             <div className="product-grid">
-              {visibleProducts.map((product) => <article className="product-card" key={product.name}>
-                <ProductVisual variant={product.visual} />
-                <div className="product-card-body"><span className="product-type">{product.type}</span><h3>{product.name}</h3><p>{product.note}</p><div className="product-meta"><span>{product.spec}</span><a href="#contact" aria-label={`Ask about ${product.name}`}><ArrowRight size={16} /></a></div></div>
-              </article>)}
+              {visibleProducts.map((product) => (
+                <article className="product-card" key={product.name}>
+                  <ProductVisual variant={product.visual} />
+                  <div className="product-card-body">
+                    <span className="product-type">{product.type}</span>
+                    <h3>{product.name}</h3>
+                    <p>{product.note}</p>
+                    <div className="product-meta">
+                      <span className="product-price">{product.spec}</span>
+                      <a href="#contact" aria-label={`Ask about ${product.name}`}><ArrowRight size={16} /></a>
+                    </div>
+                  </div>
+                </article>
+              ))}
             </div>
           </section>
 
-          <section className="guide-section">
-            <div className="guide-art"><div className="guide-ring"><Droplets size={54} strokeWidth={1.2} /></div><span>FROM FIRST LOOK<br />TO FINAL DETAIL</span></div>
-            <div className="guide-copy"><span className="section-kicker">NEED A SHORTLIST?</span><h2>Find the right fit for your next bathroom project.</h2><p>Tell us what you are sourcing, the market you serve, and the details that matter. We will help you shape the next step.</p><a className="button dark" href="#contact">Start an inquiry <ArrowRight size={17} /></a></div>
-          </section>
-
-          <section className="category-section">
-            <div className="section-heading compact"><div><span className="section-kicker">FOR EVERY SPACE</span><h2>Designed around the way <em>people live.</em></h2></div></div>
-            <div className="category-row">
-              {[['Residential', 'Warm, practical details for everyday rituals.', 'category-residential'], ['Hospitality', 'Quiet confidence for guest-facing spaces.', 'category-hospitality'], ['Project Supply', 'Clear specifications for considered builds.', 'category-project']].map(([title, copy, className]) => <a className={`category-card ${className}`} href="#contact" key={title}><span className="category-index">0{['Residential', 'Hospitality', 'Project Supply'].indexOf(title) + 1}</span><div><h3>{title}</h3><p>{copy}</p><span className="category-link">Explore the fit <MoveRight size={15} /></span></div></a>)}
+          {/* Section 4: From Our Factory to Your Sink */}
+          <section className="steps-section">
+            <div className="section-heading text-center">
+              <span className="section-kicker">SIMPLE & DIRECT</span>
+              <h2>From Our Factory to Your Sink</h2>
+              <p>No complicated processes. No middlemen. Just straightforward quality delivery.</p>
+            </div>
+            
+            <div className="steps-grid">
+              {[
+                { step: '1', title: 'Choose Your Design', icon: '🛒', desc: 'Browse our factory-direct collection. Select from premium designs crafted with lead-free brass and ceramic cartridges.' },
+                { step: '2', title: 'Strict Factory QC', icon: '✅', desc: 'Every unit undergoes 100% ultra-high-pressure water testing and rigorous salt spray testing before secure packaging.' },
+                { step: '3', title: 'Direct Shipment', icon: '🚚', desc: 'Fast, stable, and fully tracked fulfillment directly from our manufacturing facilities to your location.' },
+                { step: '4', title: 'Easy DIY Installation', icon: '🔧', desc: 'Follow our video tutorials and detailed manuals. G 1/2 standard connections included for a hassle-free setup.' }
+              ].map((item) => (
+                <div className="step-card" key={item.step}>
+                  <div className="step-badge">{item.step}</div>
+                  <div className="step-icon">{item.icon}</div>
+                  <h3>{item.title}</h3>
+                  <p>{item.desc}</p>
+                </div>
+              ))}
             </div>
           </section>
 
+          {/* Section 5: Precision Engineering */}
+          <section className="quality-section">
+            <div className="section-heading text-center">
+              <span className="section-kicker">PRECISION ENGINEERING</span>
+              <h2>Industrial-Grade Quality, Built for Life</h2>
+              <p>Every Bosen product is forged, machined, and calibrated to meet or exceed rigorous global sanitary standards.</p>
+            </div>
+            
+            <div className="quality-grid">
+              {[
+                { icon: '🔬', title: 'Brass Gravity Casting', desc: 'Advanced gravity casting technology creates dense, durable brass bodies with superior strength and corrosion resistance.' },
+                { icon: '⚙️', title: 'Micron-Level CNC Machining', desc: 'Precision CNC machining ensures perfect tolerances at the micron level for smooth operation and leak-proof performance.' },
+                { icon: '💧', title: 'Ultra-High-Pressure Testing', desc: 'Every unit tested at pressures exceeding normal household conditions to guarantee zero leaks under extreme use.' },
+                { icon: '🛡️', title: 'Salt Spray Corrosion Testing', desc: 'Rigorous salt spray testing simulates years of exposure to ensure long-lasting finishes that resist tarnishing.' }
+              ].map((item) => (
+                <div className="quality-card" key={item.title}>
+                  <div className="quality-icon">{item.icon}</div>
+                  <h3>{item.title}</h3>
+                  <p>{item.desc}</p>
+                </div>
+              ))}
+            </div>
+            
+            {/* Numbers Strip */}
+            <div className="numbers-strip">
+              <div className="number-item">
+                <h3>500,000+</h3>
+                <p>Flawless Operations Guaranteed</p>
+              </div>
+              <div className="number-item">
+                <h3>100%</h3>
+                <p>Factory QC Before Shipment</p>
+              </div>
+              <div className="number-item">
+                <h3>0%</h3>
+                <p>Lead-Free & Eco-Certified</p>
+              </div>
+            </div>
+          </section>
+
+          {/* Section 6: Dual Audience Block */}
+          <section className="dual-segment-section">
+            <div className="segment-card">
+              <span className="segment-icon">🏠</span>
+              <h2>For Homeowners & DIY Renovators</h2>
+              <p>Premium faucets at factory-direct prices. No middleman markups. Just quality craftsmanship delivered straight to your door.</p>
+              <ul className="segment-list">
+                <li>Save 50-70% vs. retail brand prices</li>
+                <li>Easy DIY installation with video guides</li>
+                <li>100% quality tested before shipment</li>
+                <li>Fast shipping directly from factory</li>
+              </ul>
+              <a className="button primary" href="#products">Shop Retail Now</a>
+            </div>
+            
+            <div className="segment-card">
+              <span className="segment-icon">🏢</span>
+              <h2>For Contractors & Wholesale Buyers</h2>
+              <p>Scale your business with factory-direct wholesale pricing. Reliable supply, consistent quality, and dedicated support for trade professionals.</p>
+              <ul className="segment-list">
+                <li>Volume discounts on bulk orders</li>
+                <li>Stable supply with agile fulfillment</li>
+                <li>OEM/ODM customization available</li>
+                <li>Comprehensive spare parts support</li>
+              </ul>
+              <a className="button dark" href="#contact" onClick={() => { window.location.hash = 'contact'; }}>Get Wholesale Pricing</a>
+            </div>
+          </section>
+
+          {/* Section 7: Testimonials */}
+          <section className="testimonials-section">
+            <div className="section-heading text-center">
+              <span className="section-kicker">TESTIMONIALS</span>
+              <h2>Trusted by Homeowners & Trade Professionals</h2>
+              <p>Join thousands of satisfied customers who made the switch to Bosen's factory-direct quality.</p>
+            </div>
+            
+            <div className="testimonials-grid">
+              {[
+                { name: 'Sarah Martinez', role: 'Homeowner', text: 'I was skeptical about buying a faucet online, but Bosen exceeded all expectations. The quality is outstanding—feels just as solid as the $300 brand name I almost bought. Saved over $200 and couldn\'t be happier!' },
+                { name: 'James Chen', role: 'DIY Renovator', text: 'As a DIY plumber, I\'ve installed dozens of faucets. Bosen is engineered better than most \'premium\' brands. The brass feels substantial, the cartridge is buttery smooth, and the finish is flawless.' },
+                { name: 'Emily Parker', role: 'Homeowner', text: 'After dealing with a leaky big-box store faucet for months, I found Bosen. The difference is night and day. No drips, smooth operation, and the waterfall design is stunning. Should\'ve gone factory-direct from the start!' }
+              ].map((item) => (
+                <div className="testimonial-card" key={item.name}>
+                  <div className="rating">★★★★★</div>
+                  <p className="testimonial-text">"{item.text}"</p>
+                  <h4>{item.name}</h4>
+                  <span className="testimonial-meta">{item.role} | Verified Purchase</span>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          {/* Section 8: B2B Success Stories */}
+          <section className="b2b-stories-section">
+            <div className="section-heading text-center">
+              <span className="section-kicker">PARTNER SUCCESS</span>
+              <h2>Wholesale Partner Success Stories</h2>
+              <p>How we help contractors and distributors maximize their operational margins.</p>
+            </div>
+            
+            <div className="stories-grid">
+              <div className="story-card">
+                <span className="story-badge">SUMMIT PROPERTY MANAGEMENT</span>
+                <p className="story-desc">Multi-Unit Residential Contractor</p>
+                <div className="story-stats">
+                  <div>
+                    <h4>450+</h4>
+                    <p>Units Upgraded</p>
+                  </div>
+                  <div>
+                    <h4>35%</h4>
+                    <p>Cost Savings</p>
+                  </div>
+                </div>
+                <p className="story-quote">"Switching to Bosen for our apartment upgrades was a game-changer. Consistent quality, reliable delivery schedules, and pricing that finally makes sense. Their wholesale support team understands contractor needs."</p>
+              </div>
+              
+              <div className="story-card">
+                <span className="story-badge">RIVERSIDE PLUMBING SUPPLY</span>
+                <p className="story-desc">Regional Hardware Distributor</p>
+                <div className="story-stats">
+                  <div>
+                    <h4>2,000+</h4>
+                    <p>Units Sold</p>
+                  </div>
+                  <div>
+                    <h4>42%</h4>
+                    <p>Margin Increase</p>
+                  </div>
+                </div>
+                <p className="story-quote">"Bosen's factory-direct model transformed our faucet category. We offer customers premium quality at competitive prices while improving our margins. Their spare parts support eliminated our biggest headache."</p>
+              </div>
+            </div>
+          </section>
+
+          {/* Section 9: FAQ Section */}
           <section className="faq-section" id="faq">
-            <div className="faq-intro"><span className="section-kicker">GOOD TO KNOW</span><h2>Questions, <em>answered.</em></h2><p>More product and export details will be added as the Bosen catalogue is confirmed.</p></div>
-            <div className="faq-list">{faqs.map(([question, answer], index) => <div className={openFaq === index ? 'faq-item open' : 'faq-item'} key={question}><button onClick={() => setOpenFaq(openFaq === index ? -1 : index)} aria-expanded={openFaq === index}><span>{question}</span>{openFaq === index ? <X size={18} /> : <ChevronDown size={18} />}</button>{openFaq === index && <p>{answer}</p>}</div>)}</div>
+            <div className="faq-intro text-center">
+              <span className="section-kicker">GOOD TO KNOW</span>
+              <h2>Frequently Asked Questions</h2>
+              <p>Everything you need to know about our products, customization, and wholesale pipelines.</p>
+            </div>
+            <div className="faq-list">
+              {faqs.map(([question, answer], index) => (
+                <div className={openFaq === index ? 'faq-item open' : 'faq-item'} key={question}>
+                  <button onClick={() => setOpenFaq(openFaq === index ? -1 : index)} aria-expanded={openFaq === index}>
+                    <span>{question}</span>
+                    {openFaq === index ? <X size={18} /> : <ChevronDown size={18} />}
+                  </button>
+                  {openFaq === index && <p>{answer}</p>}
+                </div>
+              ))}
+            </div>
           </section>
 
-          <section className="contact-section" id="contact"><div><span className="section-kicker">LET'S TALK</span><h2>Build a better bathroom <em>with Bosen.</em></h2><p>Product details and contact information are waiting for your input. This section is ready for your sales email, WhatsApp, catalogue link, or enquiry workflow.</p></div><a className="button primary" href="#top">Request a quote <ArrowRight size={17} /></a></section>
+          {/* Section 10: Contact / Inquiry Block */}
+          <section className="contact-section" id="contact">
+            <div>
+              <span className="section-kicker">CONTACT FACTORY</span>
+              <h2>Start Sourcing with Bosen</h2>
+              <p>Ready to discuss wholesale pricing, custom OEM/ODM requests, or secure replacement parts? Start an inquiry with our team below.</p>
+            </div>
+            <a className="button primary" href="#top">Submit Inquiry <ArrowRight size={17} /></a>
+          </section>
+          
         </main>
       ) : (
         <SupportPage setCurrentPage={setCurrentPage} />
