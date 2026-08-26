@@ -268,10 +268,11 @@ function App() {
 
   useEffect(() => {
     const handleHashChange = () => {
-      if (window.location.hash === '#home') {
-        setCurrentPage('home');
-      } else {
+      const hash = window.location.hash;
+      if (hash === '' || hash === '#support' || hash === '#top') {
         setCurrentPage('support');
+      } else {
+        setCurrentPage('home');
       }
     };
     window.addEventListener('hashchange', handleHashChange);
